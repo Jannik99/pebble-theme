@@ -21,10 +21,11 @@ The old names **Glas** and **Glas Lite** are still included as aliases.
 
 ### HACS
 
-1. In HACS, open the menu (⋮) → **Custom repositories**.
-2. Add `https://github.com/Jannik99/pebble-theme` with the type **Theme**.
-3. Install **Pebble**, then run the action `frontend.reload_themes`.
-4. Pick **Pebble**, **Pebble Lite** or **Pebble TV** in your user profile, or per dashboard view.
+1. In HACS, search for **Pebble** and open it.
+2. Install it, then run the action `frontend.reload_themes`.
+3. Pick **Pebble**, **Pebble Lite** or **Pebble TV** in your user profile, or per dashboard view.
+
+If Pebble does not show up in the search, add it as a custom repository: in HACS, open the menu (⋮) → **Custom repositories**, add `https://github.com/Jannik99/pebble-theme` with the type **Theme**, then continue with step 2.
 
 HACS needs themes to be enabled in `configuration.yaml`:
 
